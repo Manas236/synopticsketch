@@ -1,0 +1,61 @@
+{
+  "version": 8,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "text_processor.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "summarizer.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "utils.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "web_fetcher.py": {
+      "name": "web_fetcher.py",
+      "module": "utils",
+      "status": "completed",
+      "dependencies": [
+        "requests",
+        "BeautifulSoup4"
+      ],
+      "failures": 1
+    },
+    "config_manager.py": {
+      "name": "config_manager.py",
+      "module": "utils",
+      "status": "skipped",
+      "dependencies": [],
+      "failures": 2
+    },
+    "file_input_handler.py": {
+      "name": "file_input_handler.py",
+      "module": "utils",
+      "dependencies": [],
+      "status": "completed",
+      "failures": 1
+    },
+    "summary_formatter.py": {
+      "name": "summary_formatter.py",
+      "module": "utils",
+      "dependencies": [],
+      "status": "completed",
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-05-02T13:58:54.311595"
+}
